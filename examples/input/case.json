@@ -1,0 +1,26 @@
+{
+  "case_id": "synthetic-independent-demo",
+  "data_dictionary": {
+    "value": {
+      "meaning": "Synthetic measurement for interface demonstration only",
+      "unit": "synthetic unit"
+    },
+    "group": {
+      "meaning": "Synthetic independent group label",
+      "levels": ["control", "treatment"]
+    }
+  },
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "case_id": {"type": "string"},
+      "status": {"type": "string"},
+      "summary": {"type": "string"},
+      "main_results": {"type": "array"},
+      "sources": {"type": "array"},
+      "uncertainty": {"type": "array"},
+      "change_records": {"type": "array"}
+    },
+    "required": ["case_id", "status", "summary", "main_results", "sources", "uncertainty", "change_records"]
+  }
+}

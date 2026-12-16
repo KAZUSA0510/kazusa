@@ -1,0 +1,28 @@
+{
+  "source": {
+    "path": "synthetic.csv",
+    "expected_columns": ["value", "group"]
+  },
+  "numeric_columns": ["value"],
+  "categorical_columns": ["group"],
+  "id_columns": [],
+  "units": {"value": "synthetic unit"},
+  "duplicate_policy": "drop_exact",
+  "outlier_policy": "report",
+  "descriptive_columns": ["value"],
+  "group_column": "group",
+  "confidence_level": 0.95,
+  "seed": 20261216,
+  "analyses": [
+    {
+      "id": "treatment_minus_control",
+      "type": "independent",
+      "outcome": "value",
+      "group": "group",
+      "group_order": ["treatment", "control"],
+      "method": "welch",
+      "alternative": "two-sided",
+      "bootstrap": 100
+    }
+  ]
+}
