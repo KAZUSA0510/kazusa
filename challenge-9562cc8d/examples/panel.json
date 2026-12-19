@@ -1,0 +1,17 @@
+{
+  "file": "example.csv",
+  "id": "sample",
+  "kind": "interval",
+  "group": "material",
+  "y": "reading",
+  "error": "sd",
+  "title": "Thickness by material",
+  "labels": {"material": "Material", "reading": "Thickness"},
+  "units": {"reading": "mm"},
+  "purpose": "Compare sample means and within-material variation.",
+  "source": "Synthetic example, example.csv, rows 1–6. NA indicates no measurement.",
+  "missing": ["NA"],
+  "width_mm": 89,
+  "height_mm": 76,
+  "dpi": 360
+}
